@@ -2,7 +2,7 @@
 const USE_BACKEND = true;
 
 // TADY si každý student nastaví svoje údaje (až bude backend):
-const BACKEND_URL = "https://prv-gxea.onrender.com";
+const BACKEND_URL = "https://prv-gxea.onrender.com/chat";
 const STUDENT_ID = "Stanek_Dalibor_4ITE";
 
 const form = document.getElementById("question-form");
